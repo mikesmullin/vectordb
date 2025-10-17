@@ -1,0 +1,22 @@
+{
+  "name": "lancedb-learning",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Learning LanceDB vector database with Bun",
+  "scripts": {
+    "example1": "bun run src/example1.mjs",
+    "example2": "bun run src/example2.mjs",
+    "example3": "bun run src/example3.mjs",
+    "example4": "bun run src/example4.mjs",
+    "example5": "bun run src/example5.mjs",
+    "recall": "bun run src/example6-recall.mjs"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.10.0",
+    "@xenova/transformers": "^2.17.0",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

@@ -1,0 +1,50 @@
+# LanceDB data directory
+data/
+
+# Dependencies
+node_modules/
+.pnp.*
+.yarn/*
+
+# Bun
+bun.lockb
+*.bun
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache
+.cache/
+*.cache
+
+# Build outputs
+dist/
+build/
+out/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Prompt
+PROMPT.md
